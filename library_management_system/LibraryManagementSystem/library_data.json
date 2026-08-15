@@ -1,0 +1,63 @@
+{
+    "books": [
+        {
+            "book_id": "B101",
+            "title": "Python Programming",
+            "author": "Guido van Rossum",
+            "is_available": true,
+            "issued_to": null
+        },
+        {
+            "book_id": "B102",
+            "title": "Data Structures",
+            "author": "Mark Allen Weiss",
+            "is_available": true,
+            "issued_to": null
+        },
+        {
+            "book_id": "B103",
+            "title": "Artificial Intelligence",
+            "author": "Stuart Russell",
+            "is_available": true,
+            "issued_to": null
+        },
+        {
+            "book_id": "B104",
+            "title": "Database Management",
+            "author": "Abraham Silberschatz",
+            "is_available": true,
+            "issued_to": null
+        },
+        {
+            "book_id": "B106",
+            "title": "Deep Learning",
+            "author": "Ian Goodfellow",
+            "is_available": true,
+            "issued_to": null
+        }
+    ],
+    "members": [
+        {
+            "member_id": "M001",
+            "name": "Akshaya"
+        },
+        {
+            "member_id": "M002",
+            "name": "Priya"
+        },
+        {
+            "member_id": "M003",
+            "name": "Rahul"
+        },
+        {
+            "member_id": "M004",
+            "name": "Ramesh"
+        }
+    ],
+    "waiting_queues": {
+        "b101": [
+            "M002"
+        ]
+    },
+    "undo_stack": []
+}

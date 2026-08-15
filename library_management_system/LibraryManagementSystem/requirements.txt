@@ -1,0 +1,5 @@
+# Library Management System - DSA Project in Python
+# This project uses Python 3 and only standard libraries.
+# No external pip packages are required!
+# To run the program:
+#   python library_management.py
