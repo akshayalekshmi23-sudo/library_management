@@ -139,3 +139,10 @@ Enter your choice (1-17):
 - **Detailed Log Audits**: Track member transaction histories over longer durations.
 - **Fine / Late Fee Calculator**: Add automated fee calculations based on due dates.
 - **Database Backend**: Port storage from flat JSON files to SQLite or PostgreSQL.
+  
+## Project Report
+[View Project Report](Library_Management_System_Project_Report.pdf)
+
+
+
+[View Project Report](Library_Management_System_Project_Report.pdf)
