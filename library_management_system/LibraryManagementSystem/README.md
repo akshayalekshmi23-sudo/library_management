@@ -140,6 +140,5 @@ Enter your choice (1-17):
 - **Fine / Late Fee Calculator**: Add automated fee calculations based on due dates.
 - **Database Backend**: Port storage from flat JSON files to SQLite or PostgreSQL.
 
-  
-
-[View Project Report](Library_Management_System_Project_Report.p
+  ## Project Report
+[📄 View Project Report](Project_Report.pdf)
